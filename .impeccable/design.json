@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T13:00:00-03:00",
+  "title": "Design System: Thalasoma",
+  "extensions": {
+    "colorMeta": {
+      "navy-black": { "role": "neutral", "displayName": "Navy Black", "canonical": "#060b16", "tonalRamp": ["#03060d", "#060b16", "#0c1527", "#1b2742", "#33415f", "#56647f", "#8592ad", "#c9d2e4"] },
+      "navy-black-2": { "role": "neutral", "displayName": "Navy Black 2", "canonical": "#08101f", "tonalRamp": ["#04080f", "#08101f", "#0e1930", "#1d2a46", "#35435f", "#58667f", "#8794ad", "#cad3e4"] },
+      "panel": { "role": "neutral", "displayName": "Panel", "canonical": "#0c1527", "tonalRamp": ["#060b16", "#0c1527", "#101b31", "#152447", "#2a3a5c", "#4d5c7a", "#8592ad", "#d0d8e8"] },
+      "panel-lit": { "role": "neutral", "displayName": "Panel Lit", "canonical": "#101b31", "tonalRamp": ["#080e1b", "#101b31", "#152447", "#1a2a55", "#2f3f63", "#52617e", "#8a97b0", "#d3dae9"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "rgba(160, 185, 230, 0.12)" },
+      "hairline-strong": { "role": "neutral", "displayName": "Hairline Strong", "canonical": "rgba(160, 185, 230, 0.22)" },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#e8eef9", "tonalRamp": ["#1c2230", "#3a4254", "#5c6579", "#828ba0", "#a8b1c5", "#c9d1e2", "#e8eef9", "#f6f8fd"] },
+      "ink-muted": { "role": "neutral", "displayName": "Ink Muted", "canonical": "#b0bbd2", "tonalRamp": ["#1a202d", "#353d50", "#535c72", "#737d95", "#939eb6", "#b0bbd2", "#d0d8e8", "#eef1f8"] },
+      "ink-quiet": { "role": "neutral", "displayName": "Ink Quiet", "canonical": "#8592ad", "tonalRamp": ["#161b27", "#2b3345", "#434d63", "#5e6982", "#8592ad", "#a6b0c6", "#c8cfde", "#e9ecf3"] },
+      "cobalt": { "role": "primary", "displayName": "Cobalt", "canonical": "#2f5bf0", "tonalRamp": ["#0b1640", "#142a78", "#1f40b4", "#2f5bf0", "#3a66ff", "#6f93ff", "#a9bfff", "#e1e9ff"] },
+      "cobalt-light": { "role": "primary", "displayName": "Cobalt Light", "canonical": "#6f93ff", "tonalRamp": ["#101c45", "#1e357f", "#2f5bf0", "#4f7cff", "#6f93ff", "#93afff", "#bccdff", "#e6edff"] },
+      "cobalt-glow": { "role": "primary", "displayName": "Cobalt Glow", "canonical": "rgba(79, 124, 255, 0.35)" },
+      "signed-teal": { "role": "secondary", "displayName": "Signed Teal", "canonical": "#3dd6b5", "tonalRamp": ["#08302a", "#0f5548", "#178068", "#24ab8b", "#3dd6b5", "#72e3ca", "#a9eedf", "#e0faf3"] },
+      "amended-amber": { "role": "tertiary", "displayName": "Amended Amber", "canonical": "#f5b84a", "tonalRamp": ["#3a2606", "#62400c", "#8f5f14", "#c08523", "#f5b84a", "#f8cc7c", "#fbdfaa", "#fef4e0"] },
+      "denied-coral": { "role": "tertiary", "displayName": "Denied Coral", "canonical": "#ff8a80", "tonalRamp": ["#3d1310", "#68221d", "#96352e", "#c95146", "#ff8a80", "#ffaaa2", "#ffcac5", "#ffecea"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The hero headline only, centred." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles; tightened inside the product split." },
+      "title": { "displayName": "Title", "purpose": "Panel names, rule and capability headings, roadmap steps." },
+      "body": { "displayName": "Body", "purpose": "Running copy." },
+      "lede": { "displayName": "Lede", "purpose": "Section ledes under headlines, max 64ch." },
+      "label": { "displayName": "Label", "purpose": "Buttons, tags, permissions, segmented options, state lines. Sentence case." },
+      "mono": { "displayName": "Mono", "purpose": "Case IDs, audit feed, timestamps and recorded values only." }
+    },
+    "shadows": [
+      { "name": "panel-lift", "value": "0 1px 0 rgba(255,255,255,0.04) inset, 0 24px 48px -24px rgba(0,0,0,0.6)", "purpose": "Every wall panel." },
+      { "name": "button-lift", "value": "0 8px 20px -10px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.18)", "purpose": "Primary button at rest." },
+      { "name": "button-lift-hover", "value": "0 12px 26px -10px rgba(0,0,0,0.75), inset 0 1px 0 rgba(255,255,255,0.22)", "purpose": "Primary button on hover, with a 1px rise." },
+      { "name": "focus-halo", "value": "0 0 0 3px rgba(79,124,255,0.25)", "purpose": "Focused form fields." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "All transitions and the entrance." },
+      { "name": "sweep", "value": "1.8s ease, translateX(-12%) to 0, fade in", "purpose": "Hero light shaft entrance." },
+      { "name": "rise", "value": "1s ease, 14px up with 6px blur, 80ms stagger", "purpose": "Hero copy entrance." },
+      { "name": "assemble", "value": "1.1s ease, 28px up, scale 0.98, 10px blur, 250ms + 70ms stagger", "purpose": "Wall panels entrance." },
+      { "name": "trace-dash", "value": "stroke-dasharray 4 6, 1.2s linear infinite", "purpose": "Trace lines between linked panels; off under reduced motion." },
+      { "name": "feed-in", "value": "0.7s ease, cobalt 16% flash to transparent", "purpose": "New audit feed line." },
+      { "name": "state", "value": "0.2s to 0.35s ease", "purpose": "Hover, border, colour and shadow state changes." }
+    ],
+    "breakpoints": [
+      { "name": "wall-2col", "value": "1080px" },
+      { "name": "stack", "value": "860px" },
+      { "name": "phone", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action: Request a demo, Send.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Request a demo</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 0.95rem/1 'Hanken Grotesk', system-ui, sans-serif; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), border-color 0.25s cubic-bezier(0.16,1,0.3,1), box-shadow 0.35s cubic-bezier(0.16,1,0.3,1), transform 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary { background: #2f5bf0; color: #fff; box-shadow: 0 8px 20px -10px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.18); } .ds-btn-primary:hover { background: #3a66ff; box-shadow: 0 12px 26px -10px rgba(0,0,0,0.75), inset 0 1px 0 rgba(255,255,255,0.22); transform: translateY(-1px); } .ds-btn:active { transform: translateY(0); } .ds-btn:focus-visible { outline: 2px solid #6f93ff; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "The secondary action beside a primary: Book a meeting.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Book a meeting</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font: 600 0.95rem/1 'Hanken Grotesk', system-ui, sans-serif; text-decoration: none; color: #e8eef9; background: rgba(160,185,230,0.06); border: 1px solid rgba(160,185,230,0.22); transition: background-color 0.25s cubic-bezier(0.16,1,0.3,1), border-color 0.25s cubic-bezier(0.16,1,0.3,1); } .ds-btn-ghost:hover { background: rgba(160,185,230,0.12); border-color: rgba(160,185,230,0.36); } .ds-btn-ghost:focus-visible { outline: 2px solid #6f93ff; outline-offset: 3px; }"
+    },
+    {
+      "name": "Case Chip",
+      "kind": "chip",
+      "refersTo": "case-link",
+      "description": "Signature linking device: a mono Case ID that lights its trace across the wall.",
+      "html": "<button type=\"button\" class=\"ds-case\">CASE-0412</button>",
+      "css": ".ds-case { font: 500 0.75rem/1 'JetBrains Mono', ui-monospace, monospace; color: #6f93ff; background: rgba(79,124,255,0.1); border: 1px solid rgba(111,147,255,0.32); border-radius: 6px; padding: 5px 8px; cursor: pointer; white-space: nowrap; transition: background-color 0.2s, color 0.2s, border-color 0.2s; } .ds-case:hover { background: #2f5bf0; color: #fff; border-color: #2f5bf0; } .ds-case:focus-visible { outline: 2px solid #6f93ff; outline-offset: 3px; }"
+    },
+    {
+      "name": "State Tags",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Record-state tags: neutral, signed, amended, soon.",
+      "html": "<span class=\"ds-tag\">v3</span> <span class=\"ds-tag ds-tag-ok\">Signed</span> <span class=\"ds-tag ds-tag-amend\">Amended</span> <span class=\"ds-tag ds-tag-soon\">Soon</span>",
+      "css": ".ds-tag { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; font: 600 0.74rem/1 'Hanken Grotesk', system-ui, sans-serif; padding: 5px 8px; border-radius: 6px; color: #b0bbd2; background: rgba(160,185,230,0.08); border: 1px solid rgba(160,185,230,0.12); } .ds-tag-ok { color: #3dd6b5; background: rgba(61,214,181,0.08); border-color: rgba(61,214,181,0.25); } .ds-tag-amend { color: #f5b84a; background: rgba(245,184,74,0.08); border-color: rgba(245,184,74,0.28); } .ds-tag-soon { color: #6f93ff; background: rgba(79,124,255,0.1); border-color: rgba(111,147,255,0.3); }"
+    },
+    {
+      "name": "Product Fragment",
+      "kind": "card",
+      "refersTo": "fragment",
+      "description": "A top-lit wall panel holding one working fragment of the product.",
+      "html": "<article class=\"ds-frag\"><div class=\"ds-frag-head\"><h3 class=\"ds-frag-title\">Record history</h3><span class=\"ds-frag-chip\">CASE-0412</span></div><p class=\"ds-frag-name\">Hemoglobin, sample S-2231</p><p class=\"ds-frag-foot\">Demo data</p></article>",
+      "css": ".ds-frag { background: linear-gradient(180deg, #101b31, #0c1527 60%); border: 1px solid rgba(160,185,230,0.12); border-radius: 20px; padding: 20px; color: #e8eef9; box-shadow: 0 1px 0 rgba(255,255,255,0.04) inset, 0 24px 48px -24px rgba(0,0,0,0.6); transition: border-color 0.35s cubic-bezier(0.16,1,0.3,1); max-width: 360px; } .ds-frag:hover { border-color: rgba(111,147,255,0.6); } .ds-frag-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; } .ds-frag-title { margin: 0; font: 500 0.82rem/1.2 'Hanken Grotesk', system-ui, sans-serif; color: #8592ad; letter-spacing: 0.01em; } .ds-frag-chip { font: 500 0.75rem/1 'JetBrains Mono', monospace; color: #6f93ff; background: rgba(79,124,255,0.1); border: 1px solid rgba(111,147,255,0.32); border-radius: 6px; padding: 5px 8px; } .ds-frag-name { margin: 0; font: 500 1.1rem/1.3 'Urbanist', sans-serif; } .ds-frag-foot { margin: 14px 0 0; font: 400 0.82rem/1.4 'Hanken Grotesk', sans-serif; color: #8592ad; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form field: navy well, strong hairline, cobalt focus halo.",
+      "html": "<label class=\"ds-field\">Work email<input type=\"email\" placeholder=\"name@lab.com\"></label>",
+      "css": ".ds-field { display: grid; gap: 8px; font: 500 0.86rem/1.4 'Hanken Grotesk', system-ui, sans-serif; color: #b0bbd2; max-width: 360px; } .ds-field input { width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border-radius: 10px; background: #060b16; color: #e8eef9; border: 1px solid rgba(160,185,230,0.22); font: 400 1rem/1.4 'Hanken Grotesk', system-ui, sans-serif; transition: border-color 0.2s, box-shadow 0.2s; } .ds-field input::placeholder { color: #8592ad; } .ds-field input:hover { border-color: rgba(160,185,230,0.36); } .ds-field input:focus { outline: none; border-color: #6f93ff; box-shadow: 0 0 0 3px rgba(79,124,255,0.25); } .ds-field input[aria-invalid=\"true\"] { border-color: #ff8a80; }"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "custom",
+      "description": "Pill track for language and form intent; selected option takes a cobalt tint.",
+      "html": "<div class=\"ds-seg\" role=\"group\"><button type=\"button\" aria-pressed=\"true\">Demo</button><button type=\"button\" aria-pressed=\"false\">Meeting</button><button type=\"button\" aria-pressed=\"false\">Partner</button></div>",
+      "css": ".ds-seg { display: inline-flex; gap: 6px; padding: 4px; border: 1px solid rgba(160,185,230,0.12); border-radius: 999px; } .ds-seg button { border: 0; background: none; cursor: pointer; padding: 9px 16px; border-radius: 999px; font: 600 0.88rem/1 'Hanken Grotesk', system-ui, sans-serif; color: #8592ad; transition: background-color 0.2s, color 0.2s; } .ds-seg button:hover { color: #e8eef9; } .ds-seg button[aria-pressed=\"true\"] { background: rgba(79,124,255,0.18); color: #e8eef9; } .ds-seg button:focus-visible { outline: 2px solid #6f93ff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Fixed 72px bar; goes translucent navy with blur once scrolled.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><svg viewBox=\"0 0 32 32\" width=\"28\" height=\"28\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"#6F93FF\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"16\" cy=\"16\" r=\"11\"/><path d=\"M8 14.5c2.5-2.5 5.5-2.5 8 0s5.5 2.5 8 0\"/><path d=\"M8 19.5c2.5-2.5 5.5-2.5 8 0s5.5 2.5 8 0\" opacity=\".55\"/></g></svg><span>Thalasoma</span></a><div class=\"ds-nav-links\"><a href=\"#\">Security</a><a href=\"#\">clinicOS</a><a href=\"#\">Agents</a></div><a class=\"ds-nav-cta\" href=\"#\">Request a demo</a></nav>",
+      "css": ".ds-nav { height: 72px; display: flex; align-items: center; gap: 32px; padding: 0 24px; background: rgba(6,11,22,0.86); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid rgba(160,185,230,0.12); } .ds-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #e8eef9; font: 600 1.2rem/1 'Urbanist', sans-serif; letter-spacing: -0.01em; } .ds-nav-links { display: flex; gap: 28px; margin-right: auto; } .ds-nav-links a { color: #b0bbd2; text-decoration: none; font: 500 0.92rem/1 'Hanken Grotesk', sans-serif; transition: color 0.2s; } .ds-nav-links a:hover { color: #e8eef9; } .ds-nav a:focus-visible { outline: 2px solid #6f93ff; outline-offset: 3px; border-radius: 6px; } .ds-nav-cta { display: inline-flex; align-items: center; min-height: 38px; padding: 0 16px; border-radius: 999px; background: #2f5bf0; color: #fff; text-decoration: none; font: 600 0.875rem/1 'Hanken Grotesk', sans-serif; } .ds-nav-cta:hover { background: #3a66ff; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lit Record Room",
+    "overview": "A navy-black room with one cold cobalt light falling across it on a diagonal, and in that light, working pieces of the product laid out on a wall. Nothing on the surface is decoration for its own sake. Every panel is a fragment of a real record, a real Phase list, a real audit line, and they are tied together by one Case the visitor can follow. The system exists to make traceability visible: history, signature and amendment each have their own colour, and the page lets you watch them connect.\n\nDensity is medium. Sections breathe (96 to 160px between them), but inside a panel the information is compact and tabular, like a product screen. Type is light and large at the top, quiet and functional below. Depth comes from tonal stacking of dark solid panels with a top-lit hairline, never from glass or bright glow. Motion is one orchestrated entrance (light sweeps, copy rises, panels assemble) plus a single signature interaction: the trace.\n\nThe world was pinned by the user from a dark, technical bento reference. It is cold and exact, never playful.",
+    "keyCharacteristics": [
+      "Navy-black ground with a diagonal cobalt light shaft (118deg), fading out before the hero ends. No texture: the binary tile was tried and removed.",
+      "Dark solid panels, top-lit gradient (lit panel to panel at 60%), 1px cool hairline, 20px corners.",
+      "Three semantic colours mapped to record states: cobalt acts, teal is signed or verified, amber is amended.",
+      "Urbanist light display, Hanken Grotesk body, JetBrains Mono reserved for record IDs, timestamps and values.",
+      "Pill-shaped actions; small 6px chips for in-record data.",
+      "One linking device: the Case ID chip, which lights its whole trace across the wall."
+    ],
+    "rules": [
+      { "name": "The State Colour Rule", "body": "Teal, amber and coral mean record states and nothing else. Never use them as decoration, section accents or brand colour. A reader should be able to scan the page and know every teal thing is signed and every amber thing was changed.", "section": "colors" },
+      { "name": "The Tinted Fill Rule", "body": "State colours appear as text on a tint of the same hue at 8% with a border at 25 to 35%. Solid state fills appear only on small status markers (Phase dots, the live dot, 15px or less); larger solid fills are reserved for cobalt on the single active or primary element.", "section": "colors" },
+      { "name": "The One Light Rule", "body": "Cobalt light falls on one diagonal (118deg). Washes elsewhere on the page follow the same angle or sit as soft radial pools at the edges. No competing light directions, no neon.", "section": "colors" },
+      { "name": "The Data Is Mono Rule", "body": "Mono is used only for identifiers, timestamps and recorded values. Headings, labels and prose are never mono.", "section": "typography" },
+      { "name": "The Light At The Top Rule", "body": "The weight steps up as size steps down: display 300, headline 400, titles 500, labels 600. Never set the display in bold.", "section": "typography" },
+      { "name": "The Top-Lit Rule", "body": "Every raised surface is lit from above: gradient lighter at the top, 4% white inset line at the top edge. Shadows fall downward and are dark, never coloured.", "section": "elevation" },
+      { "name": "The Trace Rule", "body": "When a Case is traced, focus is made by dimming the rest (opacity 0.38, saturation 0.5) and raising the traced panels with a cobalt border, never by adding glow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do make every panel on a product surface a working fragment of the product with labelled demo data, tied together by one Case.",
+      "Do keep teal, amber and coral strictly for signed, amended and denied states (The State Colour Rule).",
+      "Do light raised surfaces from above: gradient panel-lit to panel, 4% white inset top line, dark downward shadow.",
+      "Do use dashed borders for previous, pending or future states, and solid borders for what is recorded.",
+      "Do set Case IDs, timestamps and values in JetBrains Mono with tabular figures, and nothing else.",
+      "Do keep the cobalt light on the 118deg diagonal. Don't add digit or code wallpaper behind copy.",
+      "Do keep a single orchestrated entrance (sweep, rise, assemble with 70ms stagger, easing cubic-bezier(0.16, 1, 0.3, 1)) and honour reduced motion."
+    ],
+    "donts": [
+      "Don't fill large areas or chips with a solid state colour; state colours are text on an 8% tint, solid only on status dots.",
+      "Don't add coloured glows, neon or outer glow shadows; focus and tracing work by contrast and dimming.",
+      "Don't set the display headline heavier than 300 or set headings in mono.",
+      "Don't add a second light direction or a decorative gradient that ignores the diagonal.",
+      "Don't put tiles on the wall that are decoration rather than product.",
+      "Don't fabricate customer names, logos, metrics or certifications in any fragment or panel."
+    ]
+  }
+}

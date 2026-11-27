@@ -1,276 +1,354 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClinicOS — Healthcare in the Palm of Your Hand</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thalasoma: secure, traceable operations software</title>
+  <meta name="description" content="Thalasoma builds platforms where companies define, run and audit their procedures. Every record is attributed and kept, and every access is controlled. clinicOS, for health labs, is the first." />
+  <meta name="theme-color" content="#060B16" />
+  <link rel="icon" href="assets/thalasoma-mark.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-  <!-- ───────────────────────── NAV ───────────────────────── -->
-  <nav class="nav" id="nav">
+  <header class="nav" id="nav">
     <div class="nav__inner">
-      <a href="#" class="nav__logo">ClinicOS</a>
-      <ul class="nav__links">
-        <li><a href="#features">Features</a></li>
-        <li><a href="#product">Product</a></li>
-        <!-- <li><a href="#testimonials">Testimonials</a></li> -->
-        <li><a href="#contact" class="nav__cta">Get Started</a></li>
-      </ul>
-      <button class="nav__burger" id="burger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- ───────────────────────── HERO ───────────────────────── -->
-  <section class="hero" id="hero">
-    <div class="hero__bg"></div>
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <div class="hero__badge reveal">High Security Standards</div>
-      <h1 class="hero__title reveal delay-1">
-        ClinicOS
-        <span class="hero__subtitle">in the palm of your hand</span>
-      </h1>
-      <div class="hero__actions reveal delay-2">
-        <!-- <a href="#contact" class="btn btn--primary">Buy now</a> -->
-        <a href="#features" class="btn btn--ghost">Learn more</a>
+      <a class="brand" href="#top" aria-label="Thalasoma, home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#mark" /></svg>
+        <span class="brand__name">Thalasoma</span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Main">
+        <a href="#security" data-i18n="nav.security">Security</a>
+        <a href="#clinicos">clinicOS</a>
+        <a href="#agents" data-i18n="nav.agents">AI agents</a>
+        <a href="#company" data-i18n="nav.company">Company</a>
+      </nav>
+      <div class="nav__end">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang__btn" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="btn btn--primary btn--sm" href="#contact" data-i18n="cta.demo">Request a demo</a>
+        <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only" data-i18n="nav.menu">Menu</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" /></svg>
+        </button>
       </div>
     </div>
-    <div class="hero__scroll-hint">
-      <span>scroll</span>
-      <div class="hero__scroll-line"></div>
-    </div>
-  </section>
+  </header>
 
-  <!-- ───────────────────────── VALUE PROP ───────────────────────── -->
-  <section class="value-prop" id="value-prop">
-    <div class="container">
-      <div class="value-prop__inner reveal">
-        <img src="https://images.assets-landingi.com/B9ffxv56/018-startup.png" alt="Innovation" class="value-prop__icon" />
-        <div class="value-prop__text">
-          <h2>What is ClinicOs?</h2>
-          <p>A complete laboratory management platform that brings clinical workflows, traceability, and data security together — accessible from any device, anywhere.</p>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__light" aria-hidden="true"></div>
+      <div class="hero__copy">
+        <h1 class="hero__title" data-i18n="hero.title">Software for work that has to be proven.</h1>
+        <p class="hero__sub" data-i18n="hero.sub">Define, run and audit every procedure. clinicOS, for labs, is our first product.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contact" data-i18n="cta.demo">Request a demo</a>
+          <a class="btn btn--ghost" href="#contact" data-calendly data-i18n="cta.meeting">Book a meeting</a>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- ───────────────────────── FEATURES ───────────────────────── -->
-  <section class="features" id="features">
-    <div class="container">
-      <h2 class="section-title reveal">Everything your clinic needs</h2>
-      <p class="section-subtitle reveal delay-1">Modular, secure, and built for real healthcare workflows.</p>
+      <!-- Bento: live product fragments, all synthetic demo data -->
+      <div class="wall" id="wall" aria-label="clinicOS product fragments, demo data">
+        <svg class="wall__trace" id="trace-lines" aria-hidden="true"></svg>
 
-      <div class="features__grid">
+        <article class="frag frag--protocol" data-trace>
+          <header class="frag__head">
+            <h2 class="frag__title" data-i18n="f.protocol">Protocol</h2>
+            <span class="tag tag--ok">v3 · <span data-i18n="f.published">published</span></span>
+          </header>
+          <p class="frag__name">Hereditary cancer panel</p>
+          <ol class="phases">
+            <li class="phase is-done"><span class="phase__dot"></span><span data-i18n="p.intake">Intake</span></li>
+            <li class="phase is-done"><span class="phase__dot"></span><span data-i18n="p.extraction">DNA extraction</span></li>
+            <li class="phase is-now"><span class="phase__dot"></span><span data-i18n="p.sequencing">Sequencing</span><button type="button" class="case-link" data-case>CASE-0412</button></li>
+            <li class="phase"><span class="phase__dot"></span><span data-i18n="p.analysis">Variant analysis</span></li>
+            <li class="phase"><span class="phase__dot"></span><span data-i18n="p.report">Signed report</span></li>
+          </ol>
+        </article>
 
-        <div class="feature-card reveal delay-1">
-          <div class="feature-card__icon-wrap">
-            <img src="https://images.assets-landingi.com/0e89pemo/014-expand.png" alt="High Security" />
-          </div>
-          <h3>High Security</h3>
-          <p>Enterprise-grade encryption and access control keep patient data protected and compliant with healthcare regulations.</p>
-        </div>
-
-        <div class="feature-card reveal delay-2">
-          <div class="feature-card__icon-wrap">
-            <img src="https://images.assets-landingi.com/pcz1240m/008-idea-3.png" alt="Traceability" />
-          </div>
-          <h3>Traceability</h3>
-          <p>Full audit trails on every sample, result, and action — so you always know what happened, when, and by whom.</p>
-        </div>
-
-        <div class="feature-card reveal delay-3">
-          <div class="feature-card__icon-wrap">
-            <img src="https://images.assets-landingi.com/pbe50jep/013-cube.png" alt="Modular" />
-          </div>
-          <h3>Modular</h3>
-          <p>Start with what you need and expand as you grow. Each module integrates seamlessly into your existing workflow.</p>
-        </div>
-
-        <div class="feature-card reveal delay-4">
-          <div class="feature-card__icon-wrap">
-            <img src="https://images.assets-landingi.com/44c12d0q/010-browser.png" alt="Highly Customizable" />
-          </div>
-          <h3>Highly Customizable</h3>
-          <p>Adapt every form, report, and workflow to match your laboratory's unique requirements — no coding needed.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ───────────────────────── PRODUCT IN USE ───────────────────────── -->
-  <section class="product" id="product">
-    <div class="product__bg"></div>
-    <div class="product__overlay"></div>
-    <div class="container">
-      <div class="product__layout">
-        <div class="product__copy reveal">
-          <img src="https://images.assets-landingi.com/3UPca7xL/005-up-arrows.png" alt="Growth" class="product__icon" />
-          <h2>ClinicOS In Use</h2>
-          <p>Fully customize the system to your team's needs, while keeping it norm compliant.</p>
-
-          <ul class="product__points">
-            <li class="reveal delay-1">
-              <span class="point-dot"></span>
-              <div>
-                <strong>From input forms to custom reports</strong>
-                <p>Make the system your own, with the ability to customize input forms, workflows, result delivery, alerts and reports.</p>
-              </div>
-            </li>
-            <li class="reveal delay-3">
-              <span class="point-dot"></span>
-              <div>
-                <strong>Keep it compliant</strong>
-                <p>Always keep your system compliant with the latest regulations and standards, with high traceability and audit trails.</p>
-              </div>
-            </li>
-            <li class="reveal delay-2">
-              <span class="point-dot"></span>
-              <div>
-                <strong>AI powered analytics</strong>
-                <p>Use AI to analyze data and provide insights, alerts and recommendations, and help your team make the most of the platform.</p>
-              </div>
-            </li>
+        <article class="frag frag--history" data-trace>
+          <header class="frag__head">
+            <h2 class="frag__title" data-i18n="f.history">Record history</h2>
+            <button type="button" class="case-link" data-case>CASE-0412</button>
+          </header>
+          <p class="frag__name"><span data-i18n="f.result">Result</span> · DNA concentration</p>
+          <ul class="hist">
+            <li><span class="hist__val mono"><s>12.1</s> → 21.1 ng/µL</span><span class="tag tag--amend" data-i18n="f.amended">amended</span>
+              <span class="hist__meta">L. Ferrari · 10:02 · <span data-i18n="f.reason">transcription error</span></span></li>
+            <li><span class="hist__val mono">12.1 ng/µL</span><span class="tag" data-i18n="f.created">created</span>
+              <span class="hist__meta">A. Ríos · 09:14 · <span data-i18n="f.step">step</span> 2.3</span></li>
           </ul>
-        </div>
+          <p class="frag__foot" data-i18n="f.kept">The original stays visible. Nothing is overwritten.</p>
+        </article>
 
-        <div class="product__visuals reveal delay-2">
-          <img src="https://images.assets-landingi.com/fdc2d0o6/comp.png" alt="Computer mockup" class="product__comp" />
-          <img src="https://images.assets-landingi.com/uc/5fb31cb3-e3d8-499e-b359-5632b5a1400c/clinicos_home.png" alt="ClinicOS dashboard" class="product__screenshot" />
-        </div>
-      </div>
-    </div>
-  </section>
+        <article class="frag frag--audit" data-trace>
+          <header class="frag__head">
+            <h2 class="frag__title" data-i18n="f.audit">Audit trail</h2>
+            <span class="live"><span class="live__dot"></span><span data-i18n="f.live">live</span></span>
+          </header>
+          <ul class="feed" id="feed" aria-live="off"></ul>
+        </article>
 
-  <!-- ───────────────────────── CTA BAND ───────────────────────── -->
-  <section class="cta-band" id="cta-band">
-    <div class="cta-band__bg"></div>
-    <div class="container">
-      <div class="cta-band__inner reveal">
-        <img src="https://images.assets-landingi.com/3AigfGTe/027-deal.png" alt="Deal" class="cta-band__icon" />
-        <div class="cta-band__copy">
-          <h2>ClinicOs: the future of Healthcare management</h2>
-          <p>Norm compliant and AI powered Healthcare management.</p>
-        </div>
-        <!-- <a href="#contact" class="btn btn--primary btn--lg">Buy it now</a> -->
-      </div>
-    </div>
-  </section>
+        <article class="frag frag--access">
+          <header class="frag__head">
+            <h2 class="frag__title" data-i18n="f.access">Access</h2>
+            <span class="tag" data-i18n="f.role">Lab technician</span>
+          </header>
+          <ul class="perms">
+            <li><span class="mono">step:execute</span><span class="perm perm--yes" data-i18n="f.allowed">allowed</span></li>
+            <li><span class="mono">result:sign</span><span class="perm perm--no" data-i18n="f.denied">denied</span></li>
+            <li><span class="mono">protocol:publish</span><span class="perm perm--no" data-i18n="f.denied">denied</span></li>
+            <li><span class="mono">patient:read</span><span class="perm perm--yes" data-i18n="f.scoped">own workspace</span></li>
+          </ul>
+          <p class="frag__foot" data-i18n="f.encrypted">Encrypted in transit and at rest.</p>
+        </article>
 
-  <!-- ───────────────────────── VIDEO / PROOF ─────────────────────────
-  <section class="proof" id="proof">
-    <div class="proof__bg"></div>
-    <div class="proof__overlay"></div>
-    <div class="container">
-      <div class="proof__layout">
-        <div class="proof__copy reveal">
-          <img src="https://images.assets-landingi.com/a5g3tflf/002-monitor.png" alt="Monitor" class="proof__icon" />
-          <h2>Show your customer their need</h2>
-          <p>A supporting statement for your Value Proposition — encourage customers to take action and complete your CTA.</p>
-        </div>
-        <div class="proof__video reveal delay-2">
-          <div class="video-embed">
-            <iframe
-              src="https://www.youtube.com/embed/c21QZnQtGqo"
-              title="ClinicOS Demo"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen
-            ></iframe>
+        <article class="frag frag--board" data-trace>
+          <header class="frag__head">
+            <h2 class="frag__title" data-i18n="f.board">Case status</h2>
+            <span class="tag" data-i18n="f.today">today</span>
+          </header>
+          <ul class="board">
+            <li><span data-i18n="p.extraction">DNA extraction</span><span class="board__chips"><i></i><i></i><i></i></span></li>
+            <li class="is-hot"><span data-i18n="p.sequencing">Sequencing</span><span class="board__chips"><button type="button" class="case-link case-link--chip" data-case>0412</button><i></i></span></li>
+            <li><span data-i18n="f.review">Awaiting sign-off</span><span class="board__chips"><i></i><i></i></span></li>
+            <li class="is-warn"><span data-i18n="f.blocked">Blocked: reagent lot</span><span class="board__chips"><i></i></span></li>
+          </ul>
+        </article>
+
+        <article class="frag frag--agent">
+          <header class="frag__head">
+            <h2 class="frag__title" data-i18n="f.agent">Procedure agent</h2>
+            <span class="tag tag--soon" data-i18n="soon">coming soon</span>
+          </header>
+          <p class="agent__line"><span class="mono">PCR_tracking_2025.xlsx</span> → <span data-i18n="f.draft">draft Protocol, 6 phases</span></p>
+          <div class="agent__ask">
+            <span data-i18n="f.waiting">Waiting for a person to review</span>
+            <span class="agent__btns"><span class="mini mini--ok" data-i18n="f.approve">Approve</span><span class="mini" data-i18n="f.edit">Edit</span></span>
           </div>
+        </article>
+
+        <p class="wall__note">
+          <span data-i18n="wall.note">Demo data. Hover or tap</span>
+          <button type="button" class="case-link" data-case id="follow">CASE-0412</button>
+          <span data-i18n="wall.note2">to follow one Case across the system.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- SECURITY & TRACEABILITY -->
+    <section class="sec" id="security">
+      <div class="sec__head">
+        <h2 class="h2" data-i18n="sec.title">Security and traceability are the product, not a feature.</h2>
+        <p class="lede" data-i18n="sec.lede">Open any record and see who created it, who changed it, when, under which procedure, and what it looked like before. Every person and every agent works under the same rules.</p>
+      </div>
+
+      <div class="anatomy">
+        <figure class="record" aria-labelledby="record-cap">
+          <div class="record__layer record__layer--value"><span class="mono">21.1 ng/µL</span><span data-i18n="an.value">The value</span></div>
+          <div class="record__layer"><span class="mono">L. Ferrari</span><span data-i18n="an.who">Who wrote it, under which permission</span></div>
+          <div class="record__layer"><span class="mono">2026-11-27 10:02</span><span data-i18n="an.when">When it happened</span></div>
+          <div class="record__layer"><span class="mono">CASE-0412 · v3 · 2.3</span><span data-i18n="an.where">Which Case, Protocol version and step</span></div>
+          <div class="record__layer record__layer--prev"><span class="mono"><s>12.1 ng/µL</s></span><span data-i18n="an.before">What it was before, and why it changed</span></div>
+          <figcaption id="record-cap" data-i18n="an.cap">Anatomy of one record in clinicOS</figcaption>
+        </figure>
+
+        <ul class="rules">
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M5 7h9M5 17h11"/><path d="M17 4l3 3-3 3"/></svg>
+            <div><h3 data-i18n="r1.t">Nothing is overwritten</h3><p data-i18n="r1.d">Confirmed results and signed entries can't be edited in place. A correction is a new, attributed entry, and the original stays visible.</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            <div><h3 data-i18n="r2.t">Encrypted everywhere</h3><p data-i18n="r2.d">Data, documents and files are encrypted in transit and at rest, on AWS infrastructure.</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5"/><path d="M16 11l2 2 4-4"/></svg>
+            <div><h3 data-i18n="r3.t">Permission per action</h3><p data-i18n="r3.d">Roles grant specific actions, such as running a step, signing a result or publishing a Protocol. Each organization's data is isolated from every other's.</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+            <div><h3 data-i18n="r4.t">Every access recorded</h3><p data-i18n="r4.d">Reads, changes and overrides land in an audit trail that ordinary staff can read, not just auditors.</p></div>
+          </li>
+          <li>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+            <div><h3 data-i18n="r5.t">Built to the standards</h3><p data-i18n="r5.d">ISO 27001, HIPAA, GDPR and Argentina's data-protection law are design rules from day one. Formal certification follows as we scale.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CLINICOS -->
+    <section class="sec sec--product" id="clinicos">
+      <div class="product">
+        <div class="product__intro">
+                    <h2 class="h2" data-i18n="cl.title">Our first product: clinicOS, for laboratories.</h2>
+          <p class="lede" data-i18n="cl.lede">Labs that run on memory, paper SOPs and spreadsheets move their procedures into clinicOS. It guides each technician step by step and keeps every result traceable. Labs in Argentina are piloting it today.</p>
+          <a class="btn btn--primary" href="#contact" data-i18n="cta.demo">Request a demo</a>
         </div>
-      </div>
-    </div>
-  </section>
-  -->
-  <!-- ───────────────────────── TESTIMONIALS ───────────────────────── 
-  <section class="testimonials" id="testimonials">
-    <div class="container">
-      <div class="testimonials__header reveal">
-        <img src="https://images.assets-landingi.com/fjZpIfWK/017-networking.png" alt="Networking" class="testimonials__icon" />
-        <h2>Client Testimonials</h2>
-      </div>
 
-      <div class="testimonials__grid">
-
-        <div class="testimonial-card reveal delay-1">
-          <div class="testimonial-card__stars">★★★★★</div>
-          <p class="testimonial-card__quote">"A few sentences about your product. How it helps solve clients' problems. It should convince the unconvinced."</p>
-          <div class="testimonial-card__author">
-            <div class="testimonial-card__avatar" style="background-image: url('https://images.assets-landingi.com/rgcP7d7A/ayo-ogunseinde-93181.png')"></div>
-            <div>
-              <strong>Your Customer Name</strong>
-              <span>Finance Officer</span>
+        <ul class="caps">
+          <li class="cap cap--wide">
+            <h3 data-i18n="c1.t">Protocols you design, enforced on the floor</h3>
+            <p data-i18n="c1.d">Build Phases, Steps and conditional forms visually. Publish a version, and every Case runs on it. Steps can block until required data is in, or allow an override only with a stated reason.</p>
+            <div class="flow" aria-hidden="true">
+              <span class="flow__node is-done" data-i18n="p.intake">Intake</span><span class="flow__edge"></span>
+              <span class="flow__node is-done" data-i18n="p.extraction">DNA extraction</span><span class="flow__edge"></span>
+              <span class="flow__node is-now" data-i18n="p.sequencing">Sequencing</span><span class="flow__edge flow__edge--dash"></span>
+              <span class="flow__node" data-i18n="p.analysis">Variant analysis</span>
             </div>
-          </div>
-        </div>
-
-        <div class="testimonial-card reveal delay-2">
-          <div class="testimonial-card__stars">★★★★★</div>
-          <p class="testimonial-card__quote">"A few sentences about your product. How it helps solve clients' problems. It should convince the unconvinced."</p>
-          <div class="testimonial-card__author">
-            <div class="testimonial-card__avatar" style="background-image: url('https://images.assets-landingi.com/t3gccR5a/jared-sluyter-2606921.png')"></div>
-            <div>
-              <strong>Your Customer Name</strong>
-              <span>Administrator</span>
-            </div>
-          </div>
-        </div>
-
+          </li>
+          <li class="cap">
+            <h3 data-i18n="c2.t">My Work</h3>
+            <p data-i18n="c2.d">Each person sees exactly what's next for them today, and nothing else.</p>
+          </li>
+          <li class="cap">
+            <h3 data-i18n="c3.t">One history per person</h3>
+            <p data-i18n="c3.d">Every Case and document about a patient or client, in order, linked.</p>
+          </li>
+          <li class="cap">
+            <h3 data-i18n="c4.t">Results and reports</h3>
+            <p data-i18n="c4.d">Values captured inside the Case and delivered as a report.</p>
+          </li>
+          <li class="cap">
+            <h3 data-i18n="c5.t">Stock that adds up</h3>
+            <p data-i18n="c5.d">Reagents consumed by the steps that use them, through recorded movements only.</p>
+          </li>
+          <li class="cap cap--row">
+            <h3 data-i18n="c6.t">An API for your other systems</h3>
+            <p data-i18n="c6.d">Orders arrive from other systems through signed, permission-scoped service accounts.</p>
+          </li>
+        </ul>
       </div>
-    </div>
-  </section>
-  -->
+    </section>
 
-  <!-- ───────────────────────── CONTACT ───────────────────────── -->
-  <section class="contact" id="contact">
-    <div class="contact__bg"></div>
-    <div class="contact__overlay"></div>
-    <div class="container">
-      <div class="contact__layout">
-        <div class="contact__copy reveal">
-          <h2>Contact Us</h2>
-          <p>Ready to transform your laboratory operations? Get in touch and we'll show you what ClinicOS can do for your team.</p>
+    <!-- AGENTS -->
+    <section class="sec" id="agents">
+      <div class="sec__head">
+        <h2 class="h2" data-i18n="ag.title">AI agents are coming. People stay in charge.</h2>
+        <p class="lede" data-i18n="ag.lede">Our agents are users of the platform: they work through the same operations, under the same permissions and the same audit trail as a person. They draft and recommend, and a named person decides.</p>
+      </div>
+      <ol class="road">
+        <li class="road__step road__step--first">
+          <h3 data-i18n="ag1.t">Procedure, quality and reporting agents</h3>
+          <p data-i18n="ag1.d">The procedure agent works through your sheets, documents and interviews and drafts each procedure as a Protocol, suggesting better workflows along the way. The quality agent spots data that doesn't add up and tells the person responsible. The reporting agent tracks the numbers you care about.</p>
+          <span class="tag tag--soon" data-i18n="ag.first">First release</span>
+        </li>
+        <li class="road__step">
+          <h3 data-i18n="ag3.t">One agent per module</h3>
+          <p data-i18n="ag3.d">Ask results, stock or Cases a question and get the answer in seconds. Save it in the system as a report.</p>
+          <span class="tag" data-i18n="ag.next">Next</span>
+        </li>
+        <li class="road__step road__step--byo">
+          <h3 data-i18n="ag4.t">Bring your own agent</h3>
+          <p data-i18n="ag4.d">Connect your own AI agent to the domain knowledge layer, so it works from your actual data, with the permissions you grant and every action recorded.</p>
+          <span class="tag tag--ok" data-i18n="ag.always">Your choice</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- COMPANY -->
+    <section class="sec sec--company" id="company">
+      <div class="sec__head">
+        <h2 class="h2" data-i18n="co.title">One engine for regulated work. Health is the first market.</h2>
+        <p class="lede" data-i18n="co.lede">Any business that has to prove how its work was done runs on procedures, records and accountability. Thalasoma builds that engine once and brings it to each market under its own product.</p>
+      </div>
+      <ul class="markets">
+        <li class="market market--live">
+          <h3 data-i18n="mk.health">Health</h3>
+          <p>clinicOS · <span data-i18n="mk.health.d">labs, clinics, pharmacies</span></p>
+          <span class="market__state" data-i18n="mk.live">In pilot</span>
+        </li>
+        <li class="market">
+          <h3 data-i18n="mk.agro">Agro</h3>
+          <p data-i18n="mk.agro.d">Lot traceability from field to buyer</p>
+          <span class="market__state" data-i18n="mk.explore">Exploring</span>
+        </li>
+        <li class="market">
+          <h3 data-i18n="mk.food">Food</h3>
+          <p data-i18n="mk.food.d">Production records and quality procedures</p>
+          <span class="market__state" data-i18n="mk.explore">Exploring</span>
+        </li>
+        <li class="market">
+          <h3 data-i18n="mk.wine">Wineries</h3>
+          <p data-i18n="mk.wine.d">From harvest to bottle, every lot accounted for</p>
+          <span class="market__state" data-i18n="mk.explore">Exploring</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="sec sec--contact" id="contact">
+      <div class="contact">
+        <div class="contact__intro">
+          <h2 class="h2" data-i18n="ct.title">See it working on your own procedures.</h2>
+          <p class="lede" data-i18n="ct.lede">Tell us a little about your organization and we'll set up a demo. Or book 30 minutes with the team.</p>
+          <a class="btn btn--ghost" href="#" data-calendly data-i18n="cta.meeting">Book a meeting</a>
         </div>
-        <form class="contact__form reveal delay-2" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+
+        <form class="form" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
           <input type="hidden" name="form-name" value="contact" />
-          <p hidden><input name="bot-field" /></p>
-          <div class="form-group">
-            <label for="name">Your Name</label>
-            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+
+          <fieldset class="form__intent">
+            <legend class="sr-only" data-i18n="fm.intent">What do you need?</legend>
+            <label class="seg"><input type="radio" name="intent" value="demo" checked /><span data-i18n="fm.demo">Request a demo</span></label>
+            <label class="seg"><input type="radio" name="intent" value="contact" /><span data-i18n="fm.contact">General enquiry</span></label>
+          </fieldset>
+
+          <div class="form__row">
+            <label class="field"><span data-i18n="fm.name">Name</span><input name="name" autocomplete="name" required /></label>
+            <label class="field"><span data-i18n="fm.email">Work email</span><input name="email" type="email" autocomplete="email" required /></label>
           </div>
-          <div class="form-group">
-            <label for="phone">Your Phone</label>
-            <input type="tel" id="phone" name="phone" placeholder="+1 555 000 0000" />
+          <div class="form__row">
+            <label class="field"><span data-i18n="fm.org">Organization</span><input name="organization" autocomplete="organization" /></label>
+            <label class="field"><span data-i18n="fm.type">You are</span>
+              <select name="type">
+                <option value="lab" data-i18n="fm.t.lab">A laboratory</option>
+                <option value="clinic" data-i18n="fm.t.clinic">A clinic or other health company</option>
+                <option value="startup" data-i18n="fm.t.startup">A startup</option>
+                <option value="investor" data-i18n="fm.t.investor">An investor or partner</option>
+                <option value="other" data-i18n="fm.t.other">Other</option>
+              </select>
+            </label>
           </div>
-          <div class="form-group">
-            <label for="email">Your E-mail</label>
-            <input type="email" id="email" name="email" placeholder="jane@clinic.com" required />
+          <label class="field"><span data-i18n="fm.msg">Message (optional)</span><textarea name="message" rows="3"></textarea></label>
+          <div class="form__end">
+            <button class="btn btn--primary" type="submit" data-i18n="fm.send">Send</button>
+            <p class="form__msg" id="form-msg" role="status"></p>
           </div>
-          <button type="submit" class="btn btn--primary btn--full">Contact Us</button>
-          <p class="form-note" id="form-msg"></p>
         </form>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ───────────────────────── FOOTER ───────────────────────── -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__inner">
-        <span class="footer__logo">ClinicOS</span>
-        <p class="footer__copy">© 2025 ClinicOS. All rights reserved.</p>
-      </div>
+  <footer class="foot">
+    <div class="foot__inner">
+      <a class="brand" href="#top" aria-label="Thalasoma, back to top">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#mark" /></svg>
+        <span class="brand__name">Thalasoma</span>
+      </a>
+      <p data-i18n="ft.line">clinicOS is a product of Thalasoma.</p>
+      <p>© 2026 Thalasoma</p>
     </div>
   </footer>
 
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M6 14c3-3 7-3 10 0s7 3 10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M6 20c3-3 7-3 10 0s7 3 10 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+  </svg>
+
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
