@@ -2,7 +2,7 @@
 'use strict';
 
 /* Set your Calendly link here. Until it is set, "Book a meeting" scrolls to the contact form. */
-const CALENDLY_URL = '';
+const CALENDLY_URL = 'https://calendly.com/ezequiel-thalasoma/30min';
 
 document.documentElement.classList.add('js');
 /* ?still renders the page without entrance motion (used for screenshots). */
